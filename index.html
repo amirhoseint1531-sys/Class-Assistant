@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="دستیار مدیریت امور کلاس">
+  <title>دستیار نماینده کلاس</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">CLASS ASSISTANT</p>
+      <h1>دستیار نماینده کلاس</h1>
+      <p class="muted">مدیریت یکپارچه امور کلاس</p>
+    </div>
+    <button class="icon-btn" id="backupBtn" aria-label="پشتیبان‌گیری" title="پشتیبان‌گیری">⇧</button>
+  </header>
+
+  <main class="container">
+    <section class="summary-grid" aria-label="خلاصه">
+      <article class="summary-card"><span>دانش‌آموزان</span><strong id="studentCount">۰</strong></article>
+      <article class="summary-card"><span>دریافتی‌ها</span><strong id="incomeTotal">۰</strong><small>تومان</small></article>
+      <article class="summary-card"><span>پرداختی‌ها</span><strong id="expenseTotal">۰</strong><small>تومان</small></article>
+      <article class="summary-card"><span>مانده صندوق</span><strong id="balanceTotal">۰</strong><small>تومان</small></article>
+    </section>
+
+    <nav class="tabs" aria-label="بخش‌ها">
+      <button class="tab active" data-view="dashboard">خانه</button>
+      <button class="tab" data-view="students">دانش‌آموزان</button>
+      <button class="tab" data-view="finance">صندوق کلاس</button>
+      <button class="tab" data-view="notes">یادداشت‌ها</button>
+      <button class="tab" data-view="tasks">وظایف</button>
+    </nav>
+
+    <section id="view" class="panel" aria-live="polite"></section>
+
+    <section class="privacy-note">
+      <strong>نکته مهم درباره اطلاعات</strong>
+      <p>اطلاعات این نسخه روی همین مرورگر و دستگاه ذخیره می‌شود. با پاک‌کردن داده‌های مرورگر ممکن است اطلاعات از بین برود؛ مرتباً از بخش پشتیبان‌گیری خروجی بگیر. این نسخه هنوز رمزگذاری یا همگام‌سازی ابری ندارد.</p>
+    </section>
+  </main>
+
+  <input id="restoreInput" type="file" accept="application/json,.json" hidden>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
